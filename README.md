@@ -24,7 +24,7 @@ This is a demo project to showcase how to use the `ol-react` library for buildin
    
 ## Showcase
 
-Here’s a quick demo of the app in
+Here’s a quick demo of the app
 ![Demo GIF](support_shots/demo.gif)
 
 ## Folder Structure
